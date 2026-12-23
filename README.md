@@ -77,3 +77,13 @@ Once you complete this assessment add `kenzie-academy-grading` (GitLab member) t
       In this particular case, the application is just a bunch of katas, and we
       can technically use those functions without running tests, thus
       `devDependencies` is used.
+
+## Run it
+
+Needs Node.js 20 or later (tested with Node 24).
+
+```sh
+npm ci
+npx mocha      # run the tests once
+npm test       # watch mode, Ctrl-C to stop
+```
